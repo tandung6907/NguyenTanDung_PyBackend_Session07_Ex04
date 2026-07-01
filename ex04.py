@@ -66,7 +66,6 @@ về tốc độ mang lại cho hệ thống production.
 """
 
 from fastapi import FastAPI, HTTPException, status
-from fastapi.testclient import TestClient
 
 app = FastAPI()
 
